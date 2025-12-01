@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\31700247\\PerfilSanti\\Perfil.back\\wwwroot\\Images\\3a1df7f8-c51e-4ef0-b867-486c454bab99.jpg",
+      "PackagePath": "staticwebassets\\Images\\3a1df7f8-c51e-4ef0-b867-486c454bab99.jpg"
+    },
+    {
+      "Id": "C:\\31700247\\PerfilSanti\\Perfil.back\\wwwroot\\Images\\a4c885c4-2842-439b-b64a-cee851d2e8a5.jpg",
+      "PackagePath": "staticwebassets\\Images\\a4c885c4-2842-439b-b64a-cee851d2e8a5.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Perfil.back.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Perfil.back.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Perfil.back.props",
+      "PackagePath": "build\\Perfil.back.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Perfil.back.props",
+      "PackagePath": "buildMultiTargeting\\Perfil.back.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Perfil.back.props",
+      "PackagePath": "buildTransitive\\Perfil.back.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

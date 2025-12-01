@@ -1,0 +1,202 @@
+﻿@page "/perfiles"
+@using Perfil.front.Models
+@using Perfil.front.Services
+@inject CarlosSantiagoService Service
+@inject ComentarioService ComentarioService
+@inject NavigationManager Navigation
+@inject HttpClient Http
+
+<h3 class="title">Perfiles</h3>
+
+<div class="container">
+
+    <!-- FORMULARIO -->
+    <div class="form-card">
+        <h4>Crear nuevo perfil</h4>
+
+        <div class="form-group">
+            <label>Nombre</label>
+            <input class="form-control" @bind="nuevoPerfil.Nombre" />
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input class="form-control" @bind="nuevoPerfil.Email" />
+        </div>
+
+        <div class="form-group">
+            <label>Teléfono</label>
+            <input class="form-control" @bind="nuevoPerfil.Telefono" />
+        </div>
+
+        <div class="form-group">
+            <label>Dirección</label>
+            <input class="form-control" @bind="nuevoPerfil.Direccion" />
+        </div>
+
+        <div class="form-group">
+            <label>Foto</label>
+            <input type="file" @onchange="OnImagenSeleccionada" class="form-control" />
+            @if (imagenPreview != null)
+            {
+                <img src="@imagenPreview" class="preview-img" />
+            }
+        </div>
+
+        <button class="btn-crear" @onclick="CrearPerfil">Guardar Perfil</button>
+    </div>
+
+    <!-- LISTADO COMO CARDS -->
+    <div class="grid">
+        @if (perfiles == null)
+        {
+            <p>Cargando...</p>
+        }
+        else
+        {
+            @foreach (var p in perfiles)
+            {
+                <div class="card">
+                    <img src="@GetImageUrl(p.Foto)" class="card-img" />
+
+                    <h5>@p.Nombre</h5>
+                    <p><strong>Email:</strong> @p.Email</p>
+                    <p><strong>Tel:</strong> @p.Telefono</p>
+                    <p><strong>Dirección:</strong> @p.Direccion</p>
+
+                    <button class="btn-eliminar" @onclick="() => EliminarPerfil(p.Id)">
+                        Eliminar
+                    </button>
+
+                    <button class="btn-comentarios" @onclick="() => MostrarComentarios(p.Id)">
+                        @(perfilSeleccionado == p.Id ? "Ocultar Comentarios" : "Ver Comentarios")
+                    </button>
+
+                    @if (perfilSeleccionado == p.Id)
+                    {
+                        <div class="comentarios-section">
+                            @if (comentarios != null && comentarios.Count > 0)
+                            {
+                                @foreach (var c in comentarios)
+                                {
+                                    <div class="comentario-card">
+                                        <p>@c.Descripcion</p>
+                                        <small>@c.Fecha.ToString("g")</small>
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <p>No hay comentarios aún.</p>
+                            }
+
+                            <div class="form-group agregar-comentario">
+                                <textarea class="form-control" placeholder="Nuevo comentario" @bind="nuevoComentario"></textarea>
+                                <button class="btn-crear" @onclick="() => AgregarComentario(p.Id)">Agregar</button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        }
+    </div>
+
+</div>
+
+@code {
+    List<CarlosSantiago>? perfiles;
+    CarlosSantiago nuevoPerfil = new();
+    Stream? imagenStream;
+    string? nombreArchivo;
+    string? imagenPreview;
+
+    int? perfilSeleccionado;
+    List<Comentario>? comentarios;
+    string nuevoComentario = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        await CargarPerfiles();
+    }
+
+    async Task CargarPerfiles()
+    {
+        perfiles = await Service.GetPerfilesAsync();
+        StateHasChanged();
+    }
+
+    async Task CrearPerfil()
+    {
+        var creado = await Service.CrearPerfilAsync(nuevoPerfil, imagenStream, nombreArchivo);
+
+        if (creado != null)
+        {
+            nuevoPerfil = new();
+            imagenStream = null;
+            nombreArchivo = null;
+            imagenPreview = null;
+
+            await CargarPerfiles();
+        }
+    }
+
+    async Task EliminarPerfil(int id)
+    {
+        var ok = await Service.DeletePerfilAsync(id);
+        if (ok) await CargarPerfiles();
+    }
+
+    async Task OnImagenSeleccionada(ChangeEventArgs e)
+    {
+        var file = (e.Value as Microsoft.AspNetCore.Components.Forms.IBrowserFile);
+
+        if (file != null)
+        {
+            imagenStream = file.OpenReadStream(maxAllowedSize: 10_000_000);
+            nombreArchivo = file.Name;
+
+            using var ms = new MemoryStream();
+            await file.OpenReadStream().CopyToAsync(ms);
+            var bytes = ms.ToArray();
+
+            imagenPreview = $"data:image/jpeg;base64,{Convert.ToBase64String(bytes)}";
+        }
+    }
+
+    string GetImageUrl(string? path)
+    {
+        if (string.IsNullOrEmpty(path))
+            return "images/default.jpg";
+        return $"{Http.BaseAddress}{path}";
+    }
+
+    // ⬇️ COMENTARIOS
+    async Task MostrarComentarios(int perfilId)
+    {
+        if (perfilSeleccionado == perfilId)
+        {
+            perfilSeleccionado = null;
+            comentarios = null;
+        }
+        else
+        {
+            perfilSeleccionado = perfilId;
+            comentarios = await ComentarioService.GetComentariosPorPerfilAsync(perfilId);
+        }
+    }
+
+    async Task AgregarComentario(int perfilId)
+    {
+        if (!string.IsNullOrWhiteSpace(nuevoComentario))
+        {
+            var c = await ComentarioService.CrearComentarioParaPerfilAsync(perfilId, nuevoComentario);
+            if (c != null)
+            {
+                comentarios ??= new List<Comentario>();
+                comentarios.Add(c);
+                nuevoComentario = "";
+                StateHasChanged();
+            }
+        }
+    }
+}

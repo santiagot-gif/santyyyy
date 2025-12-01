@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{804C8FCC-B1FD-4C67-85F4-001874DFF546}|Perfil.front\\Perfil.front.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.front\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804C8FCC-B1FD-4C67-85F4-001874DFF546}|Perfil.front\\Perfil.front.csproj|solutionrelative:perfil.front\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\obj\\Debug\\net8.0\\rwec1n0q.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Perfil.back\\obj\\Debug\\net8.0\\rwec1n0q.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\controllers\\carlossantiagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\controllers\\carlossantiagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\migrations\\20251126120651_new33.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\migrations\\20251126120651_new33.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804C8FCC-B1FD-4C67-85F4-001874DFF546}|Perfil.front\\Perfil.front.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.front\\services\\comentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804C8FCC-B1FD-4C67-85F4-001874DFF546}|Perfil.front\\Perfil.front.csproj|solutionrelative:perfil.front\\services\\comentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804C8FCC-B1FD-4C67-85F4-001874DFF546}|Perfil.front\\Perfil.front.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.front\\services\\carlossantiagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804C8FCC-B1FD-4C67-85F4-001874DFF546}|Perfil.front\\Perfil.front.csproj|solutionrelative:perfil.front\\services\\carlossantiagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\models\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\models\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\models\\carlossantiago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\models\\carlossantiago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\data\\carlossantiagocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\data\\carlossantiagocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\controllers\\comentariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\controllers\\comentariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|c:\\users\\sofa3\\onedrive\\desktop\\perfilsanti - copia\\perfilsanti\\perfil.back\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{448A4BEE-EF6F-42BE-A227-785FB08F41A1}|Perfil.back\\Perfil.back.csproj|solutionrelative:perfil.back\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "rwec1n0q.sql",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\obj\\Debug\\net8.0\\rwec1n0q.sql",
+              "RelativeDocumentMoniker": "Perfil.back\\obj\\Debug\\net8.0\\rwec1n0q.sql",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\obj\\Debug\\net8.0\\rwec1n0q.sql",
+              "RelativeToolTip": "Perfil.back\\obj\\Debug\\net8.0\\rwec1n0q.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-29T22:01:37.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ComentarioController.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Controllers\\ComentarioController.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Controllers\\ComentarioController.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Controllers\\ComentarioController.cs",
+              "RelativeToolTip": "Perfil.back\\Controllers\\ComentarioController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowDEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:03:56.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Comentario.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Models\\Comentario.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Models\\Comentario.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Models\\Comentario.cs",
+              "RelativeToolTip": "Perfil.back\\Models\\Comentario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:00:38.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CarlosSantiagoContext.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Data\\CarlosSantiagoContext.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Data\\CarlosSantiagoContext.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Data\\CarlosSantiagoContext.cs",
+              "RelativeToolTip": "Perfil.back\\Data\\CarlosSantiagoContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:58:01.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarlosSantiago.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Models\\CarlosSantiago.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Models\\CarlosSantiago.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Models\\CarlosSantiago.cs",
+              "RelativeToolTip": "Perfil.back\\Models\\CarlosSantiago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:57:43.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Perfil.back\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Perfil.back\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T11:27:18.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarlosSantiagoService.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.front\\Services\\CarlosSantiagoService.cs",
+              "RelativeDocumentMoniker": "Perfil.front\\Services\\CarlosSantiagoService.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.front\\Services\\CarlosSantiagoService.cs",
+              "RelativeToolTip": "Perfil.front\\Services\\CarlosSantiagoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:53:09.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.front\\Program.cs",
+              "RelativeDocumentMoniker": "Perfil.front\\Program.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.front\\Program.cs",
+              "RelativeToolTip": "Perfil.front\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:31:21.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Program.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Program.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Program.cs",
+              "RelativeToolTip": "Perfil.back\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:07:19.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarlosSantiagoController.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Controllers\\CarlosSantiagoController.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Controllers\\CarlosSantiagoController.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Controllers\\CarlosSantiagoController.cs",
+              "RelativeToolTip": "Perfil.back\\Controllers\\CarlosSantiagoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:46.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\appsettings.json",
+              "RelativeDocumentMoniker": "Perfil.back\\appsettings.json",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\appsettings.json",
+              "RelativeToolTip": "Perfil.back\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T18:10:25.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Perfil.back\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:03:57.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ComentarioService.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.front\\Services\\ComentarioService.cs",
+              "RelativeDocumentMoniker": "Perfil.front\\Services\\ComentarioService.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.front\\Services\\ComentarioService.cs",
+              "RelativeToolTip": "Perfil.front\\Services\\ComentarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:06:31.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251126120651_new33.cs",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Migrations\\20251126120651_new33.cs",
+              "RelativeDocumentMoniker": "Perfil.back\\Migrations\\20251126120651_new33.cs",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\Migrations\\20251126120651_new33.cs",
+              "RelativeToolTip": "Perfil.back\\Migrations\\20251126120651_new33.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:06:51.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Perfil.back\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sofa3\\OneDrive\\Desktop\\PerfilSanti - copia\\PerfilSanti\\Perfil.back\\appsettings.Development.json",
+              "RelativeToolTip": "Perfil.back\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T11:53:42.005Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
